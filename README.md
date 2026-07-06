@@ -29,13 +29,43 @@
 
 <h3 align="center">Web Application Design 💻</h3>
 
-<div style="display:flex;">
-  <img src="images/countries/pic.malaysia.jpg" width="300" alt="Homepage">
-  <img src="images/countries/pic.france.jpg" width="300" alt="Destinations">
-  <img src="images/countries/pic.greece.jpg" width="300" alt="Packages">
-  <img src="images/countries/pic.japan.jpg" width="300" alt="Services">
-  <img src="images/countries/pic.maldives.jpg" width="300" alt="Booking">
-</div>
+<p align="center"><i>A walkthrough of TravelNest, in order</i></p>
+
+<h4>1. Database Setup</h4>
+<img src="Screenshots/Database.png" width="600" alt="Database import in phpMyAdmin">
+
+<h4>2. Register</h4>
+<img src="Screenshots/Register.png" width="600" alt="Register page">
+
+<h4>3. Homepage</h4>
+<img src="Screenshots/HomePage.png" width="600" alt="Homepage">
+
+<h4>4. After Login</h4>
+<img src="Screenshots/AfterLogin.png" width="600" alt="Homepage after login">
+
+<h4>5. Packages</h4>
+<img src="Screenshots/Packages.png" width="600" alt="Travel packages listing">
+
+<h4>6. Footer</h4>
+<img src="Screenshots/Footer.png" width="600" alt="Site footer">
+
+<h4>7. Flights</h4>
+<img src="Screenshots/Flights.png" width="600" alt="Flight search and booking">
+
+<h4>8. Country Page</h4>
+<img src="Screenshots/CountryPage.png" width="600" alt="Country destination page">
+
+<h4>9. Package Detail</h4>
+<img src="Screenshots/PackageDetail.png" width="600" alt="Package detail page">
+
+<h4>10. Room Type</h4>
+<img src="Screenshots/RoomType.png" width="600" alt="Room type selection">
+
+<h4>11. Payment</h4>
+<img src="Screenshots/Payment.png" width="600" alt="Payment form">
+
+<h4>12. Payment Page</h4>
+<img src="Screenshots/PaymentPage.png" width="600" alt="Payment confirmation page">
 
 <h2 align="center">🛠️ Technologies Used</h2>
 
